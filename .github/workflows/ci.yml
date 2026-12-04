@@ -15,4 +15,5 @@ jobs:
   python:
     uses: Penguins-dev/.github/.github/workflows/python-test.yml@main
   pr:
+    if: github.event_name == 'pull_request'
     uses: Penguins-dev/.github/.github/workflows/pr-check.yml@main
